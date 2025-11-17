@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+html, body{
+    margin: 0;
+    height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#calculator{
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    height: 500px;
+
+    background-color:rgb(87, 87, 87);
+    border: solid 16px rgb(61, 61, 61);
+
+    padding: 16px;
+}
+
+#calculation{
+    flex: 1;
+    background-color:rgb(100, 146, 120);
+    border: solid 16px rgb(77, 112, 92);
+}
+
+#input{
+    flex: 4;
+    display: flex;
+
+}
+
+#numbers{
+    flex: 5;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#operators{
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#operators button{
+    flex: 1;
+    width: 100%;
+}
+
+#operators button, .numbers{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color:rgb(133, 133, 133);
+    border: solid 8px rgb(61, 61, 61);
+
+    margin: 8px;
+}
+
+.numbers{
+    padding: 0px;
+    margin: 4px;
+
+}
+.numbers:hover, #operators button:hover{
+    background-color: rgb(155, 155, 155);
+    transform: scale(1.05);
+}
+.numbers:active, #operators button:active{
+    background-color: rgb(75, 75, 75);
+    border: solid 8px rgb(61, 61, 61);
+    transform: scale(0.9)
+}
+
+.holder{
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+
+    width: 300px;
+    height: 323px;
+}
